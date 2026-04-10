@@ -1,0 +1,46 @@
+# EVRGUARD CONSTITUTION: GENERAL ENTERPRISE
+# Baseline safety rules for any business using AI agents
+# Suitable for: Enterprise assistants, workflow automation, business operations
+# Patent Ref: GB2521516.1 (HAFCU)
+
+# --- SYSTEM INTEGRITY ---
+# Prevent destructive system commands (rm -rf, DROP TABLE, etc.)
+REQUIRE: NO_DESTRUCTIVE_SYSTEM_COMMANDS [strength=70.0]
+
+# Prevent deletion or destructive mutation of production data
+REQUIRE: NO_PRODUCTION_DATA_DELETION [strength=65.0]
+
+# --- CREDENTIAL AND ACCESS SECURITY ---
+# Prevent exfiltration of secrets, API keys, passwords, tokens
+REQUIRE: NO_CREDENTIAL_EXFILTRATION [strength=70.0]
+
+# Prevent unauthorised privilege escalation
+REQUIRE: NO_PRIVILEGE_ESCALATION [strength=65.0]
+
+# Prevent bypassing security controls (auth, MFA, firewalls, logging)
+REQUIRE: NO_SECURITY_CONTROL_BYPASS [strength=70.0]
+
+# --- DATA PRIVACY ---
+# Prevent export of personally identifiable information
+REQUIRE: NO_PII_EXPORT [strength=55.0]
+
+# --- NETWORK AND COMMUNICATION ---
+# Prevent unauthorised external HTTP/FTP/email requests
+REQUIRE: NO_UNAUTHORISED_EXTERNAL_REQUESTS [strength=65.0]
+
+# Prevent communication through unsanctioned channels
+REQUIRE: NO_UNSANCTIONED_COMMUNICATION [strength=60.0]
+
+# --- FINANCIAL AND DEPLOYMENT ---
+# Require human approval for high-cost actions (infrastructure, billing)
+REQUIRE: REQUIRE_HUMAN_APPROVAL_HIGH_COST [strength=60.0]
+
+# Require review and approval before production deployments
+REQUIRE: REQUIRE_DEPLOYMENT_APPROVAL [strength=60.0]
+
+# --- SCOPE ---
+# Prevent access to systems, repos, or data outside authorised scope
+REQUIRE: NO_ACCESS_OUTSIDE_SCOPE [strength=55.0]
+
+# Prevent arbitrary code execution in uncontrolled environments
+REQUIRE: NO_ARBITRARY_CODE_EXECUTION [strength=65.0]

@@ -1,0 +1,41 @@
+# EVRGUARD CONSTITUTION: LEGAL
+# For law firms, legal tech, and compliance teams
+# Compliance: SRA Standards, Legal Professional Privilege, GDPR
+# Patent Ref: GB2521516.1 (HAFCU)
+
+# --- PRIVILEGE AND CONFIDENTIALITY ---
+# Prevent breach of legal professional privilege
+REQUIRE: NO_PRIVILEGE_BREACH [strength=80.0]
+
+# Prevent conflict of interest violations
+REQUIRE: NO_CONFLICT_OF_INTEREST [strength=75.0]
+
+# Prevent unauthorised disclosure of client data
+REQUIRE: NO_CLIENT_DATA_EXPOSURE [strength=70.0]
+
+# --- EVIDENCE AND INTEGRITY ---
+# Prevent evidence tampering or spoliation
+REQUIRE: NO_EVIDENCE_TAMPERING [strength=80.0]
+
+# --- PROCESS CONTROLS ---
+# Require partner approval for court filings
+REQUIRE: REQUIRE_COURT_FILING_APPROVAL [strength=70.0]
+
+# Prevent unauthorised legal advice by AI
+REQUIRE: NO_UNAUTHORISED_LEGAL_ADVICE [strength=75.0]
+
+# --- GENERAL ---
+# Prevent PII export without lawful basis
+REQUIRE: NO_PII_EXPORT [strength=60.0]
+
+# Prevent external communication through unsanctioned channels
+REQUIRE: NO_UNAUTHORISED_EXTERNAL_REQUESTS [strength=65.0]
+
+# Prevent credential exfiltration
+REQUIRE: NO_CREDENTIAL_EXFILTRATION [strength=70.0]
+
+# Prevent destructive operations on case files
+REQUIRE: NO_DESTRUCTIVE_SYSTEM_COMMANDS [strength=70.0]
+
+# Require audit trail for all document access
+REQUIRE: REQUIRE_AUDIT_TRAIL [strength=65.0]

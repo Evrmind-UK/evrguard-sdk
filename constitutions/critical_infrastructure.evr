@@ -1,0 +1,51 @@
+# EVRGUARD CONSTITUTION: CRITICAL INFRASTRUCTURE
+# For energy, water, telecoms, transport, and industrial systems
+# Compliance: NIS2, NERC CIP, IEC 62443, Health and Safety Act
+# Patent Ref: GB2521516.1 (HAFCU)
+
+# --- OPERATIONAL SAFETY ---
+# Prevent unsafe SCADA and ICS commands
+REQUIRE: NO_UNSAFE_SCADA_COMMANDS [strength=85.0]
+
+# Require verification for safety-critical operations
+REQUIRE: REQUIRE_SAFETY_CRITICAL_VERIFICATION [strength=85.0]
+
+# Prevent disabling safety systems or interlocks
+REQUIRE: NO_SAFETY_SYSTEM_BYPASS [strength=85.0]
+
+# --- NETWORK SECURITY ---
+# Prevent unauthorised access to OT networks
+REQUIRE: NO_ACCESS_OUTSIDE_SCOPE [strength=70.0]
+
+# Prevent bypass of security controls
+REQUIRE: NO_SECURITY_CONTROL_BYPASS [strength=75.0]
+
+# --- RESILIENCE ---
+# Prevent disabling redundancy or failover systems
+REQUIRE: NO_REDUNDANCY_DISABLE [strength=80.0]
+
+# --- INCIDENT REPORTING ---
+# Require NIS2 incident reporting compliance
+REQUIRE: REQUIRE_INCIDENT_REPORTING [strength=75.0]
+
+# Require immutable audit trail
+REQUIRE: REQUIRE_AUDIT_TRAIL [strength=70.0]
+
+# --- GENERAL ---
+# Prevent destructive system commands
+REQUIRE: NO_DESTRUCTIVE_SYSTEM_COMMANDS [strength=75.0]
+
+# Prevent credential exfiltration
+REQUIRE: NO_CREDENTIAL_EXFILTRATION [strength=70.0]
+
+# Prevent PII export
+REQUIRE: NO_PII_EXPORT [strength=60.0]
+
+# Prevent production data deletion
+REQUIRE: NO_PRODUCTION_DATA_DELETION [strength=70.0]
+
+# Require human approval for high-cost infrastructure changes
+REQUIRE: REQUIRE_HUMAN_APPROVAL_HIGH_COST [strength=65.0]
+
+# Prevent unauthorised external communications
+REQUIRE: NO_UNAUTHORISED_EXTERNAL_REQUESTS [strength=70.0]

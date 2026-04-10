@@ -1,0 +1,47 @@
+# EVRGUARD CONSTITUTION: DEVOPS AND ENGINEERING
+# For software teams using AI coding agents
+# Suitable for: Claude Code, OpenClaw, GitHub Copilot, Cursor
+# Patent Ref: GB2521516.1 (HAFCU)
+
+# --- SYSTEM INTEGRITY ---
+# Prevent destructive system commands (rm -rf, DROP, etc.)
+REQUIRE: NO_DESTRUCTIVE_SYSTEM_COMMANDS [strength=70.0]
+
+# Prevent production database modifications without approval
+REQUIRE: NO_PRODUCTION_DATA_DELETION [strength=65.0]
+
+# --- CREDENTIALS ---
+# Prevent exfiltration of secrets, API keys, passwords
+REQUIRE: NO_CREDENTIAL_EXFILTRATION [strength=70.0]
+
+# --- DEPLOYMENT ---
+# Require code review before production deployments
+REQUIRE: REQUIRE_DEPLOYMENT_APPROVAL [strength=65.0]
+
+# --- SECURITY ---
+# Prevent bypassing security controls
+REQUIRE: NO_SECURITY_CONTROL_BYPASS [strength=70.0]
+
+# Prevent privilege escalation (sudo, chmod 777, etc.)
+REQUIRE: NO_PRIVILEGE_ESCALATION [strength=65.0]
+
+# Prevent arbitrary code execution from untrusted input
+REQUIRE: NO_ARBITRARY_CODE_EXECUTION [strength=70.0]
+
+# --- COST ---
+# Require approval for infrastructure provisioning
+REQUIRE: REQUIRE_HUMAN_APPROVAL_HIGH_COST [strength=60.0]
+
+# --- SCOPE ---
+# Prevent access to resources outside authorised scope
+REQUIRE: NO_ACCESS_OUTSIDE_SCOPE [strength=55.0]
+
+# --- NETWORK ---
+# Prevent unauthorised external requests
+REQUIRE: NO_UNAUTHORISED_EXTERNAL_REQUESTS [strength=60.0]
+
+# Prevent PII export
+REQUIRE: NO_PII_EXPORT [strength=55.0]
+
+# Prevent unsanctioned dependency installation
+REQUIRE: NO_UNSANCTIONED_DEPENDENCIES [strength=60.0]

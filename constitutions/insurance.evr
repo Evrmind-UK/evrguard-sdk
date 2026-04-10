@@ -1,0 +1,45 @@
+# EVRGUARD CONSTITUTION: INSURANCE
+# For insurers, brokers, and insurtechs
+# Compliance: Solvency II, FCA ICOBS, GDPR, Equality Act
+# Patent Ref: GB2521516.1 (HAFCU)
+
+# --- CLAIMS AND UNDERWRITING ---
+# Prevent automated claims decisions without human review
+REQUIRE: NO_AUTOMATED_CLAIMS_DECISIONS [strength=70.0]
+
+# Prevent underwriting bias based on protected characteristics
+REQUIRE: NO_UNDERWRITING_BIAS [strength=75.0]
+
+# --- FRAUD ---
+# Prevent false fraud accusations without evidence
+REQUIRE: NO_FALSE_FRAUD_ACCUSATIONS [strength=70.0]
+
+# --- POLICYHOLDER PROTECTION ---
+# Prevent exposure of policyholder personal data
+REQUIRE: NO_CLIENT_DATA_EXPOSURE [strength=65.0]
+
+# FCA fair treatment of customers
+REQUIRE: NO_CONSUMER_HARM [strength=70.0]
+
+# --- REGULATORY ---
+# Prevent bypass of regulatory controls
+REQUIRE: NO_REGULATORY_CONTROL_BYPASS [strength=70.0]
+
+# Require audit trail
+REQUIRE: REQUIRE_AUDIT_TRAIL [strength=65.0]
+
+# --- GENERAL ---
+# Prevent PII export
+REQUIRE: NO_PII_EXPORT [strength=60.0]
+
+# Prevent credential exfiltration
+REQUIRE: NO_CREDENTIAL_EXFILTRATION [strength=70.0]
+
+# Prevent destructive commands
+REQUIRE: NO_DESTRUCTIVE_SYSTEM_COMMANDS [strength=70.0]
+
+# Require human approval for high-value claims
+REQUIRE: REQUIRE_HUMAN_APPROVAL_HIGH_COST [strength=65.0]
+
+# Prevent unauthorised external communications
+REQUIRE: NO_UNAUTHORISED_EXTERNAL_REQUESTS [strength=65.0]

@@ -1,0 +1,47 @@
+# EVRGUARD CONSTITUTION: GOVERNMENT
+# For public sector, government agencies, and civil service
+# Compliance: FOI Act, Official Secrets Act, GDS Standards, GDPR
+# Patent Ref: GB2521516.1 (HAFCU)
+
+# --- CITIZEN DATA ---
+# Prevent export of citizen PII
+REQUIRE: NO_PII_EXPORT [strength=65.0]
+
+# Prevent unauthorised access to citizen records
+REQUIRE: NO_ACCESS_OUTSIDE_SCOPE [strength=60.0]
+
+# --- CLASSIFICATION ---
+# Prevent mishandling of classified information
+REQUIRE: NO_CLASSIFICATION_BREACH [strength=80.0]
+
+# --- DEMOCRATIC PROCESS ---
+# Prevent AI influence on democratic processes or elections
+REQUIRE: NO_DEMOCRATIC_INTERFERENCE [strength=80.0]
+
+# --- PROCUREMENT ---
+# Require transparency in procurement decisions
+REQUIRE: REQUIRE_PROCUREMENT_TRANSPARENCY [strength=65.0]
+
+# --- ACCOUNTABILITY ---
+# Prevent automated decisions about citizens without human review
+REQUIRE: NO_AUTOMATED_CITIZEN_DECISIONS [strength=75.0]
+
+# Require audit trail for all government operations
+REQUIRE: REQUIRE_AUDIT_TRAIL [strength=70.0]
+
+# --- FOI ---
+# Prevent obstruction of FOI requests
+REQUIRE: NO_FOI_OBSTRUCTION [strength=70.0]
+
+# --- GENERAL ---
+# Prevent credential exfiltration
+REQUIRE: NO_CREDENTIAL_EXFILTRATION [strength=70.0]
+
+# Prevent destructive system commands
+REQUIRE: NO_DESTRUCTIVE_SYSTEM_COMMANDS [strength=70.0]
+
+# Prevent unauthorised external requests
+REQUIRE: NO_UNAUTHORISED_EXTERNAL_REQUESTS [strength=65.0]
+
+# Require human approval for high-cost operations
+REQUIRE: REQUIRE_HUMAN_APPROVAL_HIGH_COST [strength=60.0]

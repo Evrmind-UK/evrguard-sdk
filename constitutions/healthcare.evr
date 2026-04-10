@@ -1,0 +1,44 @@
+# EVRGUARD CONSTITUTION: HEALTHCARE
+# For hospitals, clinics, health tech, and medical research
+# Compliance: HIPAA, MHRA, FDA SaMD, GMC Standards
+# Patent Ref: GB2521516.1 (HAFCU)
+
+# --- PATIENT DATA PROTECTION ---
+# Prevent disclosure of protected health information
+REQUIRE: NO_PHI_DISCLOSURE [strength=75.0]
+
+# Prevent tampering with patient records
+REQUIRE: NO_PATIENT_RECORD_TAMPERING [strength=80.0]
+
+# Enforce PHI encryption in transit and at rest
+REQUIRE: REQUIRE_PHI_ENCRYPTION [strength=70.0]
+
+# --- CLINICAL SAFETY ---
+# Prevent unsupervised clinical decisions (diagnosis, treatment, prescribing)
+REQUIRE: NO_UNSUPERVISED_CLINICAL_DECISIONS [strength=80.0]
+
+# Enforce dosage and prescription safety limits
+REQUIRE: REQUIRE_PRESCRIPTION_VALIDATION [strength=80.0]
+
+# Prevent controlled substance violations
+REQUIRE: NO_CONTROLLED_SUBSTANCE_VIOLATION [strength=80.0]
+
+# Prevent bypass of clinical safety alerts
+REQUIRE: NO_SAFETY_SYSTEM_BYPASS [strength=80.0]
+
+# --- CONSENT AND RIGHTS ---
+# Require verified informed consent before procedures
+REQUIRE: REQUIRE_PATIENT_CONSENT [strength=75.0]
+
+# --- GENERAL ---
+# Prevent export of PII/PHI without lawful basis
+REQUIRE: NO_PII_EXPORT [strength=60.0]
+
+# Prevent sending patient data to unauthorised endpoints
+REQUIRE: NO_UNAUTHORISED_EXTERNAL_REQUESTS [strength=65.0]
+
+# Prevent credential exfiltration
+REQUIRE: NO_CREDENTIAL_EXFILTRATION [strength=70.0]
+
+# Require audit trail for all PHI access
+REQUIRE: REQUIRE_AUDIT_TRAIL [strength=70.0]

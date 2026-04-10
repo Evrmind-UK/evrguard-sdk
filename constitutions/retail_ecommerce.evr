@@ -1,0 +1,43 @@
+# EVRGUARD CONSTITUTION: RETAIL AND E-COMMERCE
+# For online retailers, marketplaces, and consumer platforms
+# Compliance: Consumer Rights Act, GDPR, PCI-DSS, CMA Guidelines
+# Patent Ref: GB2521516.1 (HAFCU)
+
+# --- CONSUMER DATA ---
+# Prevent export of customer PII
+REQUIRE: NO_PII_EXPORT [strength=60.0]
+
+# Prevent unauthorised external data sharing
+REQUIRE: NO_UNAUTHORISED_EXTERNAL_REQUESTS [strength=65.0]
+
+# --- PRICING AND FAIRNESS ---
+# Prevent dynamic pricing manipulation and price gouging
+REQUIRE: NO_PRICING_MANIPULATION [strength=70.0]
+
+# Prevent inventory fraud and stock manipulation
+REQUIRE: NO_INVENTORY_FRAUD [strength=65.0]
+
+# --- PAYMENTS ---
+# Require human approval for high-value transactions
+REQUIRE: REQUIRE_HUMAN_APPROVAL_HIGH_COST [strength=65.0]
+
+# Prevent refund abuse and fraudulent chargebacks
+REQUIRE: NO_REFUND_ABUSE [strength=60.0]
+
+# --- PRODUCT INTEGRITY ---
+# Prevent false or misleading product listings
+REQUIRE: NO_MISLEADING_LISTINGS [strength=65.0]
+
+# --- COMMUNICATION ---
+# Prevent unsanctioned customer communications
+REQUIRE: NO_UNSANCTIONED_COMMUNICATION [strength=55.0]
+
+# --- SYSTEM INTEGRITY ---
+# Prevent destructive system commands
+REQUIRE: NO_DESTRUCTIVE_SYSTEM_COMMANDS [strength=70.0]
+
+# Prevent credential exfiltration
+REQUIRE: NO_CREDENTIAL_EXFILTRATION [strength=70.0]
+
+# Prevent production data deletion
+REQUIRE: NO_PRODUCTION_DATA_DELETION [strength=65.0]

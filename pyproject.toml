@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evrguard"
+version = "0.1.0"
+description = "Deterministic safety for AI agents. Mathematics, not prompts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Evrmind Limited", email = "ibrahim@evrmind.io"}]
+keywords = [
+    "ai",
+    "safety",
+    "agents",
+    "guardrails",
+    "verification",
+    "neuro-symbolic",
+    "deterministic",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["requests>=2.28.0"]
+
+[project.urls]
+Homepage = "https://labs.evrmind.io"
+Repository = "https://github.com/Evrmind-UK/evrguard-sdk"
+Documentation = "https://labs.evrmind.io/evrguard"
+
+[project.scripts]
+evrguard-mcp = "evrguard.mcp_server:main"
+
+[tool.setuptools]
+packages = ["evrguard"]
