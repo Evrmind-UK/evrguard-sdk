@@ -16,8 +16,6 @@ keywords = [
     "agents",
     "guardrails",
     "verification",
-    "neuro-symbolic",
-    "deterministic",
 ]
 classifiers = [
     "Development Status :: 4 - Beta",
