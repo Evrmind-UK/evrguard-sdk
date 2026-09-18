@@ -8,7 +8,7 @@ Claude Desktop, OpenClaw, and any MCP-compatible client.
 Run:
 
     python -m evrguard.mcp_server
-    python -m evrguard.mcp_server --api-url https://evrguard.up.railway.app
+    python -m evrguard.mcp_server --api-url https://api.evrmind.io
     python -m evrguard.mcp_server --transport sse --port 3001
 """
 
@@ -29,7 +29,7 @@ class EvrmindMCPServer:
 
     Args:
         api_url: URL of the EvrGuard API (default: env EVRGUARD_API_URL or
-                 https://evrguard.up.railway.app)
+                 https://api.evrmind.io)
         api_key: Optional API key for the EvrGuard API
         audit_log_path: Local audit log path
         tool_config_path: Optional JSON file describing proxied tools
@@ -321,7 +321,7 @@ def main():
     parser = argparse.ArgumentParser(description="EvrGuard MCP Safety Server")
     parser.add_argument("--api-url", default=None,
                         help="EvrGuard API URL (default: env EVRGUARD_API_URL "
-                             "or https://evrguard.up.railway.app)")
+                             "or https://api.evrmind.io)")
     parser.add_argument("--api-key", default=None)
     parser.add_argument("--transport", default="stdio", choices=["stdio", "sse"])
     parser.add_argument("--port", type=int, default=3001)

@@ -1,13 +1,13 @@
 """
 EvrGuard Python SDK
 ====================
-Deterministic safety for AI agents. Mathematics, not prompts.
+Policy enforcement for AI agents. Every action checked before it runs.
 
 Quick start:
 
     from evrguard import EvrmindGuard
 
-    guard = EvrmindGuard(api_url="https://evrguard.up.railway.app")
+    guard = EvrmindGuard(api_url="https://api.evrmind.io")
 
     @guard.wrap_tool
     def execute_query(sql):
@@ -26,7 +26,7 @@ from .sdk import (
     EvrmindAuthError,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = [
     "EvrmindGuard",
     "AsyncEvrmindGuard",

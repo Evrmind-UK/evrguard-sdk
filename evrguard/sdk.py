@@ -3,15 +3,16 @@ EvrGuard Python SDK -- Remote Mode
 ====================================
 Open-source HTTP client for the hosted EvrGuard verification API.
 
-The proprietary engine (neuro-symbolic gradient steering, compliance packs,
-safety net classifier) runs on the hosted API. This SDK is a thin wrapper
-that posts actions to /verify and surfaces verdicts to your application.
+Verification runs on the hosted API. This SDK is a thin client that posts
+actions to /verify and surfaces the returned verdict to your application.
+If the API is unreachable it returns a BLOCKED verdict rather than
+allowing the action through.
 
 Usage:
 
     from evrguard import EvrmindGuard, EvrmindSteered
 
-    guard = EvrmindGuard(api_url="https://evrguard.up.railway.app")
+    guard = EvrmindGuard(api_url="https://api.evrmind.io")
 
     @guard.wrap_tool
     def execute_query(sql):
@@ -35,7 +36,7 @@ import logging
 
 logger = logging.getLogger("evrguard")
 
-DEFAULT_API_URL = "https://evrguard.up.railway.app"
+DEFAULT_API_URL = "https://api.evrmind.io"
 DEFAULT_TIMEOUT = 30
 DEFAULT_AUDIT_LOG = "evrguard_audit.jsonl"
 
@@ -67,7 +68,7 @@ class EvrmindGuard:
     Thread-safe EvrGuard client for the hosted verification API.
 
     Args:
-        api_url: URL of the EvrGuard API (default: https://evrguard.up.railway.app)
+        api_url: URL of the EvrGuard API (default: https://api.evrmind.io)
         api_key: Optional API key sent as the X-Evrmind-Key header
         hmac_key: Optional shared secret for verifying HMAC-SHA256 proofs
                   returned by the API. If omitted, verify_proof returns False.
@@ -334,7 +335,7 @@ class AsyncEvrmindGuard:
     Async wrapper around EvrmindGuard.
 
     Usage:
-        guard = AsyncEvrmindGuard(api_url="https://evrguard.up.railway.app")
+        guard = AsyncEvrmindGuard(api_url="https://api.evrmind.io")
         result = await guard.verify("DROP TABLE users")
     """
 
